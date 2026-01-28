@@ -1,0 +1,12 @@
+TRADER BEHAVIOR INSIGHTS REPORT
+==============================
+
+Total Unique Traders: 32
+Elite Traders (Top 10%): 4
+Win Rate of Contrarian Trades: 88.68%
+Win Rate of Standard Trades: 81.40%
+
+Key Findings:
+1. Elite traders tend to trade more during [Check Plot] periods.
+2. Contrarian strategies (trading against extremes) show [Check Stats] win rates.
+3. The ecosystem PnL reflects [Check Plot] correlation with sentiment peaks.

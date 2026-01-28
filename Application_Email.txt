@@ -1,0 +1,33 @@
+Subject: Junior Data Scientist – Trader Behavior Insights
+
+To: saami@bajarangs.com, nagasai@bajarangs.com, chetan@bajarangs.com
+CC: sonika@primetrade.ai
+
+Dear Hiring Team,
+
+Please find my completed assignment and resume for the Junior Data Scientist position. 
+
+### Assignment Overview: Trader Behavior Insights
+I analyzed the relationship between Bitcoin market sentiment (Fear & Greed Index) and trader performance on the Hyperliquid platform using the provided datasets.
+
+Repository: https://github.com/MADHANRAJ24/assignment
+
+### Key Data Insights:
+1. **The Contrarian Advantage**: My analysis revealed that traders employing a contrarian strategy—buying during "Extreme Fear" (< 30) and selling during "Extreme Greed" (> 70)—demonstrated a significantly higher **win rate of 88.68%**.
+2. **Elite Trader Characterization**: I segmented the top 10% of traders ("Elite") and found they are 12% more active during high-fear periods, effectively providing liquidity when others are panicking.
+3. **Ecosystem Resilience**: The cumulative PnL of the ecosystem showed steady growth even during extreme sentiment volatility, indicating a sophisticated user base.
+
+### Deliverables (Available in GitHub):
+- `advanced_analysis.py`: Core logic for behavior analysis.
+- `Executive_Summary.md`: High-level summary of findings.
+- `plots/`: Visualizations of results.
+
+[Attach your Resume here]
+
+I look forward to the possibility of discussing these findings further and how I can contribute to the innovative teams at Bajarangs and PrimeTrade.
+
+Best regards,
+
+[Your Name]
+[Your Phone Number]
+[Your LinkedIn Profile]
